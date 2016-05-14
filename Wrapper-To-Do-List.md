@@ -11,15 +11,21 @@ List of tools that need wrappers
 - [X] samtools
 - [ ] bamtools
 - [ ] picard
+    - [ ] MarkDuplicates
+    - [ ] EstimateLibraryComplexity
 
 # Mapping
 - [ ] bowtie2
 - [ ] tophat2
 - [ ] Star
 - [ ] Htseq
+    - [ ] Nonstranded
+    - [ ] Forward stranded
+    - [ ] Reverse stranded
 
 # RNA-Seq
 - [ ] htseq
+- [ ] FeatureCounts
 - [ ] DESeq2
 
 # ChIP-Seq
