@@ -9,6 +9,7 @@ List of tools that need wrappers
 - [ ] picard
     - [ ] CollectRnaSeqMetrics
 - [ ] [Preseq](http://smithlabresearch.org/software/preseq/)
+- [ ] [dupRadar](http://bioconductor.org/packages/release/bioc/html/dupRadar.html)
 
 # General
 - [X] samtools
