@@ -8,7 +8,7 @@ List of tools that need wrappers
 - [ ] RseQC
 - [ ] picard
     - [ ] CollectRnaSeqMetrics
-- [ ] [Preseq](http://smithlabresearch.org/software/preseq/)
+- [X] [Preseq](http://smithlabresearch.org/software/preseq/)
 - [ ] [dupRadar](http://bioconductor.org/packages/release/bioc/html/dupRadar.html)
 
 # General
@@ -19,7 +19,7 @@ List of tools that need wrappers
     - [ ] EstimateLibraryComplexity
 
 # Mapping
-- [ ] bowtie2
+- [X] bowtie2
 - [ ] tophat2
 - [ ] Star
 - [ ] Htseq
